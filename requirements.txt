@@ -1,0 +1,6 @@
+sphinx
+sphinx-book-theme
+myst-parser
+sphinx-design
+sphinx-autobuild
+sphinx-copybutton

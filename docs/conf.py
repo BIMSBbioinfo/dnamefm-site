@@ -1,0 +1,14 @@
+project = 'DNAmeFM'
+author = 'Bioinformatics and Omics Data Science Platform'
+copyright = '2026, Lauria A. et al.'
+extensions = ['myst_parser', 'sphinx_design', 'sphinx_copybutton', 'sphinx.ext.mathjax']
+html_theme = 'sphinx_book_theme'
+html_title = 'DNAmeFM'
+html_logo = '_static/images/dnamefm-logo-final.svg'
+html_favicon = '_static/icons/dnamefm-icon.svg'
+templates_path = ['_templates']
+html_static_path = ['_static']
+html_css_files = ['custom.css']
+html_theme_options = {'show_toc_level': 1, 'use_download_button': False, 'use_fullscreen_button': False, 'footer_content_items': ['footer-author.html', 'last-updated.html', 'extra-footer.html']}
+myst_enable_extensions = ['colon_fence', 'dollarmath']
+exclude_patterns = ['_build']

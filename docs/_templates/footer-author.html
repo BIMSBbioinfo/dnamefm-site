@@ -1,0 +1,10 @@
+{% if author %}
+<p class="component-author">
+&copy; {{ copyright }} &middot; Powered by the {{ author }}, MDC-BIMSB
+</p>
+{# Platform logo: put the file in _static/images/ and uncomment, adjusting the filename and link
+<a href="[PLATFORM URL]" target="_blank" rel="noopener">
+  <img src="{{ pathto('_static/images/platform-logo.svg', 1) }}" alt="Platform logo" style="height:2.2em">
+</a>
+#}
+{% endif %}

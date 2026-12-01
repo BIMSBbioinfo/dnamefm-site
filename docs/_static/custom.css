@@ -1,0 +1,24 @@
+:root { --pst-color-primary: #235d70; }
+html[data-theme="dark"] { --pst-color-primary: #8bc6d5; }
+.project-kicker { font-size: .73rem; font-weight: 650; letter-spacing: .13em; color: var(--pst-color-text-muted); margin: .5rem 0 1rem; }
+.sd-card { border-radius: .45rem !important; box-shadow: none !important; }
+.sd-card .sd-card-header { font-weight: 600; }
+.bd-main .bd-content .bd-article-container { max-width: 62rem; }
+
+/* Resource hub cards */
+.project-cta { margin: .25rem 0 1rem; }
+.resource-card { border: 1px solid var(--pst-color-border) !important; transition: border-color .15s ease, transform .15s ease; }
+.resource-card:hover { border-color: var(--pst-color-primary) !important; transform: translateY(-1px); }
+.resource-card .resource-label { display: flex; align-items: center; gap: .6rem; font-size: .74rem; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; color: var(--pst-color-text-muted); margin-bottom: .6rem; }
+.resource-card .sd-card-body > p:first-of-type { font-size: 1.15rem; margin-bottom: .35rem; }
+.resource-card .sd-card-body > p:last-child { margin-bottom: 0; }
+
+/* Official brand marks (Simple Icons, CC0; bioRxiv wordmark from biorxiv.org) */
+.resource-card .resource-label::before { content: ""; flex-shrink: 0; width: 1.35rem; height: 1.35rem; background-repeat: no-repeat; background-position: center; background-size: contain; }
+.resource-card-github .resource-label::before { background-color: currentColor; -webkit-mask: url(icons/github.svg) center / contain no-repeat; mask: url(icons/github.svg) center / contain no-repeat; }
+.resource-card-hf .resource-label::before { background-color: #FFD21E; -webkit-mask: url(icons/huggingface.svg) center / contain no-repeat; mask: url(icons/huggingface.svg) center / contain no-repeat; }
+.resource-card-biorxiv .resource-label::before { display: none; }
+.resource-card-biorxiv .sd-card-body { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem; }
+.resource-card-biorxiv .sd-card-body::before { content: ""; order: -1; width: 7.5rem; height: 2.6rem; background: url(icons/biorxiv.png) left center / contain no-repeat; }
+html[data-theme="dark"] .resource-card-biorxiv .sd-card-body::before { background-color: #fff; background-origin: content-box; padding: .3rem .6rem; border-radius: .3rem; width: 8.5rem; box-sizing: border-box; }
+.resource-card-biorxiv .sd-card-body > p:first-of-type { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
